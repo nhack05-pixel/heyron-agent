@@ -1,1 +1,32 @@
-
+{
+  "sources": [
+    {
+      "name": "Dark Core AI Facebook Group",
+      "url": "https://www.facebook.com/groups/darkcoreai",
+      "type": "facebook_group",
+      "start_date": "2026-03-18",
+      "last_checked_at": null,
+      "last_seen_post_ids": []
+    }
+  ],
+  "last_run": null,
+  "seen_posts": [],
+  "filters": [
+    "KDP",
+    "ebookwriter",
+    "AI publishing",
+    "account warning",
+    "review delay",
+    "cover",
+    "formatting",
+    "ranking",
+    "categories",
+    "keywords",
+    "ads",
+    "policy",
+    "book launch",
+    "sales results",
+    "prompt",
+    "workflow"
+  ]
+}
